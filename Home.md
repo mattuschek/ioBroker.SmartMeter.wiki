@@ -2,7 +2,7 @@
 
 ***
 
-## Top Anleitung. Bitte unbedingt lesen.
+## Top Anleitung, bitte unbedingt lesen
 https://ottelo.jimdofree.com/stromz%C3%A4hler-auslesen-tasmota/
 
 ## Zwei mögliche Leseköpfe mit WLAN
