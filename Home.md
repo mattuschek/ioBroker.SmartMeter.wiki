@@ -9,6 +9,7 @@ https://ottelo.jimdofree.com/stromz%C3%A4hler-auslesen-tasmota/
 Hichi IR Lesekopf mit 1,5m Kabel und Wemos D1 Mini
 (WLAN kann außerhalb Zählerkasten platziert werden)
 https://www.ebay.de/itm/314727468492
+
 Hichi IR WIFI Lesekopf
 (WLAN direkt im Lesekopf, deshalb WLAN innerhalb Zählerkasten)
 https://www.amazon.de/dp/B0CH95T7X4/
