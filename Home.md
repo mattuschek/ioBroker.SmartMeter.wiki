@@ -60,24 +60,67 @@ Ersteinrichtung:
 https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/#ersteinrichtung
 
 Test-Ausleseskript
-```
+````````````
 >D
 >B
 =>sensor53 r
 >M 1
 +1,3,s,0,9600,Haus
 #
+````````````
+
+
+Zum Testen, ob vom Stromzähler Daten ankommen, den Sensor im Raw Dump Mode starten.
+
+Dazu im Tasmota-Webinterface unter  
+"Consoles" > "Console"  
+folgenden Befehl eingeben:
+```
+sensor53 d1
 ```
 
 
+Fertiges Ausleseskript von Tasmota für eigenen Smart Meter kopieren.  
+https://tasmota.github.io/docs/Smart-Meter-Interface/
+
+Nachfolgend das Skript für den "EMH Metering eHZM".  
+Das Skript passt, weil hier die OBIS-Kennzahlen identisch zu meinem "EMH Metering eHZ-P" sind.  
+Achtung!  
+Vor dem Befehl "sensor53" muss ein Istgleich-Zeichen "=" sein und kein Minus "-"!
+``````````````````````````````````````````````````
+>D
+>B
+=>sensor53 r
+>M 1
++1,3,s,0,9600,
+1,77070100600100FF@#,Zaehlernummer,,serialnr,16
+1,77070100010800FF@1000,Pos Wirkenergie tariflos,kWh,pos_wirk_tariflos,1
+1,77070100010801FF@1000,Pos Wirkenergie Tarif 1,kWh,pos_wirk_tarif_1,1
+1,77070100010802FF@1000,Pos Wirkenergie Tarif 2,kWh,pos_wirk_tarif_2,1
+1,77070100020800FF@1000,Neg Wirkenergie tariflos,kWh,neg_wirk_tariflos,1
+1,77070100020801FF@1000,Neg Wirkenergie Tarif 1,kWh,neg_wirk_tarif_1,1
+1,77070100020802FF@1000,Neg Wirkenergie Tarif 2,kWh,neg_wirk_tarif_2,1
+1,77070100100700FF@1,Momentanwirkleistung,W,momentanwirkleistung,0
+#
+``````````````````````````````````````````````````
 
 
-Test-Ausleseskript
-```````````````
+Obiges Ausleseskript umgebaut für meinen Anwendungsfall.  
+Nur Zählerstand in kWh und aktueller Verbrauch in W werden übertragen.
+
+EMH Metering eHZ-P  
+Achtung!  
+Vor dem Befehl "sensor53" muss ein Istgleich-Zeichen "=" sein und kein Minus "-"!
+``````````````````````````````````````````````````
 >D
 >B
 =>sensor53 r
 >M 1
 +1,3,s,0,9600,Haus
+1,77070100010800FF@1000,Zaehlerstand,kWh,Total_in,1
+1,77070100100700FF@1,Aktueller Verbrauch,W,Power_curr,0
 #
-```````````````
+``````````````````````````````````````````````````
+
+
+
