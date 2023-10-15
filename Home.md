@@ -5,7 +5,7 @@
 ## Top Anleitungen
 Bitte unbedingt lesen!  
 Hier wird so gut wie alles erklärt.  
-https://ottelo.jimdofree.com/stromz%C3%A4hler-auslesen-tasmota/
+https://ottelo.jimdofree.com/stromz%C3%A4hler-auslesen-tasmota/  
 https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/
 
 ## Zwei mögliche Leseköpfe mit WLAN
