@@ -69,3 +69,15 @@ Test-Ausleseskript
 #
 ```
 
+
+
+
+Test-Ausleseskript
+```````````````
+>D
+>B
+=>sensor53 r
+>M 1
++1,3,s,0,9600,Haus
+#
+```````````````
