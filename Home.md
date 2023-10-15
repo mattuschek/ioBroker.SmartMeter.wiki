@@ -69,7 +69,7 @@ Test-Ausleseskript
 #
 ````````````
 
-
+  
 Zum Testen, ob vom Stromzähler Daten ankommen, den Sensor im Raw Dump Mode starten.
 
 Dazu im Tasmota-Webinterface unter  
