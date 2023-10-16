@@ -45,7 +45,7 @@ https://ottelo.jimdofree.com/stromz%C3%A4hler-auslesen-tasmota/#4d
 ESP8266 Pinout Reference  
 https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/
 
-Der zum Flashen benötigte Treiber "CH340" kann hier heruntergeladen werden:  
+Der zum Flashen benötigte Windows-Treiber "CH340" kann hier heruntergeladen werden:  
 https://www.wemos.cc/en/latest/ch340_driver.html
 
 ## Tasmota flashen
