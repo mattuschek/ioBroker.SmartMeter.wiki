@@ -141,6 +141,18 @@ folgenden Befehl eingeben:
 sensor53 d1
 ```
 
+## Tasmota feste IP-Adresse zuweisen
+https://www.smarthome-tricks.de/esp8266/tasmota-feste-ip-adresse-zuweisen/
+
+Dazu im Tasmota-Webinterface unter
+"Consoles" > "Console"
+folgende Befehle eingeben.
+Hierzu natürlich die IP-Adresse entsprechend an das eigene Netzwerk anpassen.
+```
+savedata 1
+ipaddress1 192.168.2.130
+savedata 0
+```
 
 
 
