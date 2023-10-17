@@ -1,4 +1,4 @@
-# Welcome to the ioBroker.SmartMeter wiki!
+# Wiki - ioBroker.SmartMeter
 Dieses Wiki befindet sich im Aufbau, Stand 17.10.2023.
 
 ***
