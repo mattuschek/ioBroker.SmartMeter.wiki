@@ -80,7 +80,7 @@ https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/#wlan_konfigurieren
 Ersteinrichtung:  
 https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/#ersteinrichtung
 
-Test-Ausleseskript
+Test-Skript
 ````````````
 >D
 >B
