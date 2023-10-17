@@ -65,6 +65,9 @@ Tasmota Image herunterladen.
 Für den Wemos D1 Mini das 4M+ Flash Image.  
 https://ottelo.jimdofree.com/stromz%C3%A4hler-auslesen-tasmota/#Downloads
 
+Achtung!  
+Während dem Flashen darf nichts an RX und TX angeschlossen sein!
+
 Falls im WLAN ein MAC-Filter verwendet wird, bitte die in Tasmotizer angezeigt MAC merken.
 
 ## Tasmota konfigurieren
