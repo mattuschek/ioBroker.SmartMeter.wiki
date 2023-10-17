@@ -1,4 +1,4 @@
-# Wiki - ioBroker.SmartMeter
+# Wiki - In ioBroker einen Stromzähler mit IR Lesekopf auslesen
 Dieses Wiki befindet sich im Aufbau, Stand 17.10.2023.
 
 ***
