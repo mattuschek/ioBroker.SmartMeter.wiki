@@ -80,7 +80,8 @@ https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/#wlan_konfigurieren
 Ersteinrichtung:  
 https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/#ersteinrichtung
 
-Test-Skript
+Das Test-Skript von der Webseite "Ersteinrichtung" hat bei mir NICHT funktioniert, weil keine Suchzeilen im Skript sind.  
+**Dieses Test-Skript bitte nicht verwenden!**
 ````````````
 >D
 >B
@@ -89,17 +90,6 @@ Test-Skript
 +1,3,s,0,9600,Haus
 #
 ````````````
-
-
-Zum Testen, ob vom Stromzähler Daten ankommen, den Sensor im Raw Dump Mode starten.
-
-Dazu im Tasmota-Webinterface unter  
-"Consoles" > "Console"  
-folgenden Befehl eingeben:
-```
-sensor53 d1
-```
-
 
 Fertiges Ausleseskript von Tasmota für eigenen Smart Meter kopieren.  
 https://tasmota.github.io/docs/Smart-Meter-Interface/
@@ -125,7 +115,6 @@ Vor dem Befehl "sensor53" muss ein Istgleich-Zeichen "=" sein und kein Minus "-"
 #
 ``````````````````````````````````````````````````
 
-
 Obiges Ausleseskript umgebaut für meinen Anwendungsfall.  
 Nur Zählerstand in kWh und aktueller Verbrauch in W werden übertragen.
 
@@ -142,6 +131,20 @@ Vor dem Befehl "sensor53" muss ein Istgleich-Zeichen "=" sein und kein Minus "-"
 1,77070100100700FF@1,Aktueller Verbrauch,W,Power_curr,0
 #
 ``````````````````````````````````````````````````
+
+Zum Testen, ob vom Stromzähler Daten ankommen, den Sensor im Raw Dump Mode starten.
+
+Dazu im Tasmota-Webinterface unter  
+"Consoles" > "Console"  
+folgenden Befehl eingeben:
+```
+sensor53 d1
+```
+
+
+
+
+
 
 
 
