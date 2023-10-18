@@ -1,5 +1,5 @@
 # Wiki - In ioBroker einen Stromzähler mit IR Lesekopf auslesen
-Dieses Wiki befindet sich im Aufbau, Stand 17.10.2023.
+Dieses Wiki befindet sich im Aufbau, Stand 18.10.2023.
 
 ***
 
@@ -40,6 +40,20 @@ Wemos D1 Mini Kabelbelegung
 
 ## Benötigte ioBroker-Adapter
 "Sonoff" - Zum Auslesen der Daten vom IR Lesekopf mit Tasmota.
+
+## Vorbereitung Stromzähler
+**Wichtig!**  
+Zwei Punkte sind beim Stromzähler zu beachten.
+
+1. PIN = OFF  
+Im Stromzähler muss die PIN-Abfrage deaktiviert werden.  
+Das ist immer der Fall, wenn im Display die Momentanwirkleistung angezeigt wird.
+
+2. INF = ON  
+Im Stromzähler muss INF aktiviert werden.  
+
+Punkt 2 war bei mir nicht der Fall.  
+Deshalb wurde bei mir in Tasmota der aktuelle Verbrauch nicht angezeigt.
 
 ## Wemos D1 Mini
 Anschluss Lesekopf:  
