@@ -179,7 +179,7 @@ https://forum.iobroker.net/topic/35033/sonoff-adapter/15?_=1697979622826
 Ich verwende für Sonoff Port 1885, weil MQTT auf Port 1883 läuft.
 
 In Tasmota unter
->Configuration > Configure Logging
+>>Configuration > Configure Logging
 steht der Parameter "Telemetry period" auf 300 Sek =  5 Min.
 Damit der aktuelle Verbrauch alle 10 Sek. in ioBroker aktualisiert wird, habe ich bei
 
