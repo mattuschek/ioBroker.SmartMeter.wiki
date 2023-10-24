@@ -181,8 +181,9 @@ Ich verwende für Sonoff Port 1885, weil MQTT auf Port 1883 läuft.
 In Tasmota unter  
 "Configuration" > "Configure Logging"  
 steht der Parameter "Telemetry period" per Default auf 300 Sek. =  5 Min.  
-Dadurch werden die Daten nur alle 5 Min. in ioBroker aktualisiert.  
-Damit der aktuelle Verbrauch alle 10 Sek. in ioBroker aktualisiert wird, habe ich "Telemetry period" 10 Sek. gestellt.
+Dadurch werden die Daten aber nur alle 5 Min. in ioBroker aktualisiert.  
+Ich habe "Telemetry period" auf 10 Sek. gestellt, damit der aktuelle Verbrauch schneller in ioBroker aktualisiert wird.
+
 
 
 ioBroker Sonoff Instanz
