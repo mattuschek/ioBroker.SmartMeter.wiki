@@ -26,7 +26,7 @@ https://www.amazon.de/dp/B0CH95T7X4/
 Ich habe den "Hichi IR Lesekopf mit 1,5m Kabel und Wemos D1 Mini" gekauft:  
 https://www.ebay.de/itm/314727468492
 
-Lieferung:
+Lieferung
 ![IR-Lesekopf_Lieferung](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/31c5c132-733b-4d16-916e-dc61a4266de3)
 
 Wemos D1 Mini vorne
@@ -184,12 +184,19 @@ steht der Parameter "Telemetry period" per Default auf 300 Sek. =  5 Min.
 Dadurch werden die Daten aber nur alle 5 Min. in ioBroker aktualisiert.  
 Ich habe "Telemetry period" auf 10 Sek. gestellt, damit der aktuelle Verbrauch schneller in ioBroker aktualisiert wird.
 
-
-
 ioBroker Sonoff Instanz
+![ioBroker_Sonoff_Instanz](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/3b662801-be1d-4988-b107-b4d453b67d5f)
+
 Tasmota Configuration MQTT
+![Tasmota_Configuration_MQTT](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/be479001-a13f-439d-94f3-9674792bb235)
+
 Tasmota Configuration Logging
+![Tasmota_Configuration_Logging](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/32c13e05-d306-47f0-aa51-5e7bd2d9311d)
+
 Tasmota Configuration Other
+![Tasmota_Configuration_Other](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/1cc0ecb9-6ed4-42e9-8d14-39f9d94fb647)
+
+
 
 
 
