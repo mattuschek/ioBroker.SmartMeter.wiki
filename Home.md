@@ -1,5 +1,5 @@
 # Wiki - In ioBroker einen Stromzähler mit IR Lesekopf auslesen
-Dieses Wiki befindet sich im Aufbau, Stand 18.10.2023.
+Dieses Wiki befindet sich im Aufbau, Stand 24.10.2023.
 
 ***
 
