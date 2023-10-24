@@ -201,5 +201,3 @@ Tasmota Configuration Other
 
 
 
-
-
