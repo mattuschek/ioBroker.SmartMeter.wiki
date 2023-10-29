@@ -215,26 +215,27 @@ Nach dieser Anleitung habe ich InfluxDB 2 installiert.
 Dort wird jeder Schritt erlärt, was dabei passiert.  
 https://pimylifeup.com/raspberry-pi-influxdb/
 
-`# InfluxDB-Key zum Ordner "/usr/share/keyrings/" hinzufügen.`
-`curl https://repos.influxdata.com/influxdata-archive.key | gpg --dearmor | sudo tee /usr/share/keyrings/influxdb-archive-keyring.gpg >/dev/null`
-`# Kontrolle`
-`ls -lh /usr/share/keyrings/`
-`# Repository zur sources list hinzufügen.`
-`# (lsb_release -cs) liest den Namen der Debian-Version aus (z.B. bullseye) und setzt ihn in den String ein.`
-`echo "deb [signed-by=/usr/share/keyrings/influxdb-archive-keyring.gpg] https://repos.influxdata.com/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/influxdb.list`
-`# Kontrolle`
-`ls -lh /etc/apt/sources.list.d`
-`cat /etc/apt/sources.list.d/influxdb.list`
-`# RPi updaten, InfluxDB 2 installieren, Dienst starten`
-`sudo apt update && sudo apt upgrade -y`
-`sudo apt install influxdb2`
-`sudo systemctl unmask influxdb`
-`sudo systemctl enable influxdb`
-`sudo systemctl start influxdb`
-`sudo systemctl status influxdb`
+`# InfluxDB-Key zum Ordner "/usr/share/keyrings/" hinzufügen.
+curl https://repos.influxdata.com/influxdata-archive.key | gpg --dearmor | sudo tee /usr/share/keyrings/influxdb-archive-keyring.gpg >/dev/null
+# Kontrolle
+ls -lh /usr/share/keyrings/
+# Repository zur sources list hinzufügen.
+# (lsb_release -cs) liest den Namen der Debian-Version aus (z.B. bullseye) und setzt ihn in den String ein.
+echo "deb [signed-by=/usr/share/keyrings/influxdb-archive-keyring.gpg] https://repos.influxdata.com/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
+# Kontrolle
+ls -lh /etc/apt/sources.list.d
+cat /etc/apt/sources.list.d/influxdb.list
+# RPi updaten, InfluxDB 2 installieren, Dienst starten
+sudo apt update && sudo apt upgrade -y
+sudo apt install influxdb2
+sudo systemctl unmask influxdb
+sudo systemctl enable influxdb
+sudo systemctl start influxdb
+sudo systemctl status influxdb
+`
 
 ### InfluxDB 2 konfigurieren
-Zum Webinterface verbinden:
+Zum Webinterface verbinden:  
 http://<IPADDRESS>:8086/
 
 Grundkonfiguration durchführen.
