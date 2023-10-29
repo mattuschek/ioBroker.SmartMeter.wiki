@@ -215,7 +215,8 @@ Nach dieser Anleitung habe ich InfluxDB 2 installiert.
 Dort wird jeder Schritt erlärt, was dabei passiert.  
 https://pimylifeup.com/raspberry-pi-influxdb/
 
-`# InfluxDB-Key zum Ordner "/usr/share/keyrings/" hinzufügen.
+```
+# InfluxDB-Key zum Ordner "/usr/share/keyrings/" hinzufügen.
 curl https://repos.influxdata.com/influxdata-archive.key | gpg --dearmor | sudo tee /usr/share/keyrings/influxdb-archive-keyring.gpg >/dev/null
 # Kontrolle
 ls -lh /usr/share/keyrings/
@@ -232,7 +233,7 @@ sudo systemctl unmask influxdb
 sudo systemctl enable influxdb
 sudo systemctl start influxdb
 sudo systemctl status influxdb
-`
+```
 
 ### InfluxDB 2 konfigurieren
 Zum Webinterface verbinden:  
