@@ -1,5 +1,5 @@
 # Wiki - In ioBroker einen Stromzähler mit IR Lesekopf auslesen
-Dieses Wiki befindet sich im Aufbau, Stand 24.10.2023.
+Dieses Wiki befindet sich im Aufbau, Stand 29.10.2023.
 
 ***
 
@@ -39,7 +39,8 @@ Wemos D1 Mini Kabelbelegung
 ![Wemos_D1_Mini_Kabelbelegung](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/9dee129a-cb6a-41ef-b2f5-3e6e61e93286)
 
 ## Benötigte ioBroker-Adapter
-"Sonoff" - Zum Auslesen der Daten vom IR Lesekopf mit Tasmota.
+"Sonoff" - Zum Auslesen der Daten vom IR Lesekopf mit Tasmota.  
+"InfluxDB" - Zum Speichern der ausgelesen Daten in InfluxDB (Datenbank).
 
 ## Vorbereitung Stromzähler
 **Wichtig!**  
@@ -242,6 +243,4 @@ http://<IPADDRESS>:8086/
 Grundkonfiguration durchführen.
 
 
-`
-das ist code
-`
+
