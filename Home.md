@@ -238,7 +238,7 @@ sudo systemctl status influxdb
 
 ### InfluxDB 2 konfigurieren
 Zum Webinterface verbinden:  
-http://<IPADDRESS>:8086/
+http://IPADDRESS:8086/
 
 Grundkonfiguration durchführen.
 
