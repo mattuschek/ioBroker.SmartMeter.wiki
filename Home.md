@@ -1,5 +1,5 @@
-# Wiki - In ioBroker einen Stromzähler mit IR Lesekopf auslesen
-Dieses Wiki befindet sich im Aufbau, Stand 29.10.2023.
+# Wiki - In ioBroker einen Stromzähler mit IR Lesekopf auslesen und Daten in InfluxDB 2 speichern
+Dieses Wiki befindet sich im Aufbau, Stand 31.10.2023.
 
 ***
 
