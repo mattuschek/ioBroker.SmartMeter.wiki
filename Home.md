@@ -240,7 +240,6 @@ sudo systemctl status influxdb
 Zum Webinterface verbinden:  
 http://IPADDRESS:8086/
 
-Grundkonfiguration durchführen.
+InfluxDB-Grundkonfiguration durchführen.
 
-
-
+In ioBroker den InfluxDB-Adapter installieren.
