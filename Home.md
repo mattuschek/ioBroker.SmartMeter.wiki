@@ -248,6 +248,8 @@ In ioBroker den InfluxDB-Adapter installieren.
 InfluxDB konfigurieren siehe Abschnitt "ioBroker mit InfluxDB verbinden":  
 https://blog.helmutkarger.de/balkonkraftwerk-teil-11-visualisierung-fuer-ahoydtu-und-opendtu-mit-grafana/
 
+![ioBroker_InfluxDB_Instanz](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/5c93b4a9-199a-4640-8008-ea6dcc67f3c0)
+
 
 
 
