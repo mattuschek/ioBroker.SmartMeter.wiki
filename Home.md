@@ -69,7 +69,8 @@ https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/
 Der zum Flashen benötigte Windows-Treiber "CH340" kann hier heruntergeladen werden:  
 https://www.wemos.cc/en/latest/ch340_driver.html
 
-## Tasmota flashen
+## Tasmota
+### Tasmota flashen
 Video-Anleitung:  
 https://www.youtube.com/watch?v=RbyXqJiBC8Q
 
@@ -85,7 +86,7 @@ Während dem Flashen darf nichts an RX und TX angeschlossen sein!
 
 Falls im WLAN ein MAC-Filter verwendet wird, bitte die in Tasmotizer angezeigt MAC merken.
 
-## Tasmota konfigurieren
+### Tasmota konfigurieren
 Komplette Anleitung:  
 https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/
 
@@ -157,7 +158,7 @@ sensor53 d1
 ```
 Befehl mit Return abschließen.
 
-## Tasmota feste IP-Adresse zuweisen
+### Tasmota feste IP-Adresse zuweisen
 https://www.smarthome-tricks.de/esp8266/tasmota-feste-ip-adresse-zuweisen/
 
 Dazu im Tasmota-Webinterface unter  
