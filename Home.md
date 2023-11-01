@@ -202,12 +202,12 @@ Installing InfluxDB to the Raspberry Pi
 https://pimylifeup.com/raspberry-pi-influxdb/
 
 InfluxDB OSS v2 Documentation  
-https://docs.influxdata.com/influxdb/v2/
+https://docs.influxdata.com/influxdb/v2/  
 Install InfluxDB | InfluxDB OSS v2 Documentation  
 https://docs.influxdata.com/influxdb/v2/install/?t=Linux
 
 InfluxData Downloads  
-https://portal.influxdata.com/downloads/
+https://portal.influxdata.com/downloads/  
 InfluxData - Package Repository  
 https://repos.influxdata.com/
 
