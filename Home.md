@@ -245,5 +245,9 @@ InfluxDB-Grundkonfiguration durchführen.
 ## In ioBroker InfluxDB konfigurieren
 In ioBroker den InfluxDB-Adapter installieren.
 
+InfluxDB konfigurieren siehe Abschnitt "ioBroker mit InfluxDB verbinden":
+https://blog.helmutkarger.de/balkonkraftwerk-teil-11-visualisierung-fuer-ahoydtu-und-opendtu-mit-grafana/
+
+
 
 
