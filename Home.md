@@ -171,7 +171,7 @@ savedata 0
 ```
 Jeden Befehl mit Return abschließen.
 
-## Sonoff konfigurieren
+## In ioBroker Sonoff konfigurieren
 In ioBroker den Sonoff-Adapter installieren.
 
 Sonoff konfigurieren:  
@@ -242,4 +242,8 @@ http://IPADDRESS:8086/
 
 InfluxDB-Grundkonfiguration durchführen.
 
+## In ioBroker InfluxDB konfigurieren
 In ioBroker den InfluxDB-Adapter installieren.
+
+
+
