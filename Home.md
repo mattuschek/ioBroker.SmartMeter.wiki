@@ -14,6 +14,8 @@ https://emh-metering.com/produkte/haushaltszaehler-smart-meter/ehz-p/
 
 ![EMH-metering-eHZ-P-DE_Basiszaehler_Stromwandler](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/c8b016a1-ba60-4bb7-943e-b149ebc94374)
 
+<img src="https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/c8b016a1-ba60-4bb7-943e-b149ebc94374" width="50" height="50">
+
 ## Zwei mögliche Leseköpfe mit WLAN
 Hichi IR Lesekopf mit 1,5m Kabel und Wemos D1 Mini  
 (WLAN kann außerhalb Zählerkasten platziert werden)  
