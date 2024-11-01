@@ -12,8 +12,6 @@ https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/
 ## Mein Stromzähler "EMH Metering eHZ-P"
 https://emh-metering.com/produkte/haushaltszaehler-smart-meter/ehz-p/
 
-![EMH-metering-eHZ-P-DE_Basiszaehler_Stromwandler](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/c8b016a1-ba60-4bb7-943e-b149ebc94374)
-
 <img src="https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/c8b016a1-ba60-4bb7-943e-b149ebc94374" width="50%" height="50%">
 
 ## Zwei mögliche Leseköpfe mit WLAN
@@ -29,16 +27,16 @@ Ich habe den "Hichi IR Lesekopf mit 1,5m Kabel und Wemos D1 Mini" gekauft:
 https://www.ebay.de/itm/314727468492
 
 Lieferung  
-![IR-Lesekopf_Lieferung](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/31c5c132-733b-4d16-916e-dc61a4266de3)
+<img src="https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/31c5c132-733b-4d16-916e-dc61a4266de3" width="50%" height="50%">
 
 Wemos D1 Mini vorne  
-![Wemos_D1_Mini_vorne](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/51d049cb-e1a4-4511-aafd-6fbc9fc66862)
+<img src="https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/51d049cb-e1a4-4511-aafd-6fbc9fc66862" width="50%" height="50%">
 
 Wemos D1 Mini hinten  
-![Wemos_D1_Mini_hinten](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/1ed2a006-67fc-43dd-9702-d5a8565dd151)
+<img src="https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/1ed2a006-67fc-43dd-9702-d5a8565dd151" width="50%" height="50%">
 
 Wemos D1 Mini Kabelbelegung  
-![Wemos_D1_Mini_Kabelbelegung](https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/9dee129a-cb6a-41ef-b2f5-3e6e61e93286)
+<img src="https://github.com/mattuschek/ioBroker.SmartMeter/assets/96886632/9dee129a-cb6a-41ef-b2f5-3e6e61e93286" width="50%" height="50%">
 
 ## Benötigte ioBroker-Adapter
 "Sonoff" - Zum Auslesen der Daten vom IR Lesekopf mit Tasmota.  
