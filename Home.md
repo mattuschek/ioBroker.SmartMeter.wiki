@@ -1,5 +1,5 @@
 # Wiki - In ioBroker einen Stromzähler mit IR Lesekopf auslesen und Daten in InfluxDB 2 speichern
-Dieses Wiki befindet sich im Aufbau, Stand 01.11.2023.
+Dieses Wiki befindet sich im Aufbau, Stand 31.12.2024.
 
 ***
 
@@ -91,10 +91,10 @@ Komplette Anleitung:
 https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/
 
 WLAN konfigurieren:  
-https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/#wlan_konfigurieren
+https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/#WLAN_konfigurieren
 
 Ersteinrichtung:  
-https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/#ersteinrichtung
+https://hessburg.de/tasmota-wifi-smartmeter-konfigurieren/#Ersteinrichtung
 
 Das Test-Skript von der Webseite "Ersteinrichtung" hat bei mir NICHT funktioniert, weil keine Suchzeilen im Skript sind.  
 **Dieses Test-Skript bitte nicht verwenden!**
