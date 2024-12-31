@@ -159,7 +159,10 @@ sensor53 d1
 Befehl mit Return abschließen.
 
 ### Tasmota feste IP-Adresse zuweisen
-https://www.smarthome-tricks.de/esp8266/tasmota-feste-ip-adresse-zuweisen/
+https://www.smarthome-tricks.de/esp8266/tasmota-feste-ip-adresse-zuweisen/  
+
+Tasmota Wi-Fi Commands  
+https://tasmota.github.io/docs/Commands/#wi-fi
 
 Dazu im Tasmota-Webinterface unter  
 "Consoles" > "Console"  
